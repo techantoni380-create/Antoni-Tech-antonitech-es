@@ -86,7 +86,7 @@ Comprobaciones realizadas: doce páginas, enlaces internos, recursos, traduccion
 
 ## Recursos y licencias
 
-Logo y vídeo: materiales aportados por Yonathan Alvarado. Cabecera: edición del diseño aprobado. Imágenes de proyectos: recursos de almazara.ch, todosconhernan.com y la web de Edis Alvarado facilitadas en el proyecto. La composición de Studi1 representa un diseño en desarrollo.
+Logo y vídeo: materiales aportados por Yonathan Alvarado. Cabecera: edición del diseño aprobado. Imágenes de proyectos: recursos de almazara.ch, todosconhernan.com y la web de Edis Alvarado facilitadas en el proyecto. La web oficial de STUDI1 está publicada en [studi1.com](https://studi1.com/).
 
 Las fuentes Barlow Condensed y Manrope se incluyen localmente con sus licencias OFL en `assets`.
 
@@ -119,7 +119,7 @@ La portada crece con su contenido. La firma y los controles de la presentación 
 
 ## Galería de proyectos y servicios
 
-Inicio incluye los cuatro proyectos en una galería con flechas, contador y navegación mediante teclado. Se muestran dos por vista en escritorio y uno en móvil. La galería no avanza automáticamente; las webs de ALMAZARA y Todos con Hernán mantienen su navegación y la opción Ampliar. Studi1 aparece identificado como diseño en desarrollo. El enlace «Creemos el tuyo» abre WhatsApp.
+Inicio incluye los cuatro proyectos en una galería con flechas, contador y navegación mediante teclado. Se muestran dos por vista en escritorio y uno en móvil. La galería no avanza automáticamente; las webs de ALMAZARA y Todos con Hernán mantienen su navegación y la opción Ampliar. La tarjeta de STUDI1 permite visitar la web del gimnasio. El enlace «Creemos el tuyo» abre WhatsApp.
 
 Los nueve servicios se presentan con iconos, beneficios y enlaces a su información completa. Se conservan los idiomas español e inglés.
 
@@ -187,7 +187,7 @@ El vídeo inicia sin sonido, con botón para activarlo. El control de pausa deti
 
 El vídeo está optimizado a 1920×1080, 24 fps, conservando su duración completa y audio. No se ha añadido otra copia a la lista de 21 vídeos de la biografía. assets/hero-media.css y el bloque de cabecera en assets/site.js controlan esta presentación.
 
-Studi1 utiliza el logo oficial facilitado por el cliente, con sus proporciones originales, tanto en las tarjetas como en la ficha del proyecto. El estado continúa siendo diseño en desarrollo.
+Studi1 utiliza el logo oficial facilitado por el cliente, con sus proporciones originales, tanto en las tarjetas como en la ficha del proyecto. La ficha incluye un enlace a la web publicada.
 
 Comprobación realizada: secuencia 8 s → final real del vídeo → 8 s, repetición, pausa y reanudación, visibilidad, sonido, recuperación del bloqueo de reproducción y enlaces. La prueba visual y de reproducción en navegador sigue pendiente.
 

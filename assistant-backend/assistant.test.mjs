@@ -58,7 +58,7 @@ test('Responses request uses server credentials and bounded stateless context',a
     assert.equal(options.headers.Authorization,'Bearer test-key-not-real');
     const body=JSON.parse(options.body);assert.equal(body.store,false);assert.equal(body.max_output_tokens,800);
     assert.equal(body.model,'test-model');assert.deepEqual(body.input,data.messages);
-    assert.match(body.instructions,/Studi1 is a design in development/);
+    assert.match(body.instructions,/GIMNÀS STUDI1[^}]*https:\/\/studi1\.com\//);
     assert.equal(body.safety_identifier.length,64);assert.ok(!body.safety_identifier.includes('192.0.2.10'));
     return Response.json({status:'completed',output:[{type:'reasoning'},{type:'message',content:[{type:'output_text',text:'Podemos revisar tu idea.'}]}]});
   });
