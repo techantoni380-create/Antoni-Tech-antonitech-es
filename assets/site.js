@@ -122,7 +122,7 @@
       description: ['Tiendas online, plataformas y webs de autor, del diseño visual al código en producción.', 'Online shops, platforms and author websites, from visual design to production code.'] },
     { eyebrow: ['WEB · SOFTWARE · DISEÑO GRÁFICO', 'WEB · SOFTWARE · GRAPHIC DESIGN'],
       es: ['WEB.', 'APPS.', 'SOFTWARE.'], en: ['WEB.', 'APPS.', 'SOFTWARE.'],
-      description: ['Frontend, backend y sistemas, con una base de diseño gráfico y formación en Ingeniería Informática.', 'Frontend, backend and systems, grounded in graphic design and Computer Engineering studies.'] }
+      description: ['Frontend, backend y sistemas, con una base de diseño gráfico y formación en sistemas informáticos.', 'Frontend, backend and systems, grounded in graphic design and IT systems training.'] }
   ];
   let activeSlide = 0;
   let slideshowTimer = null;
