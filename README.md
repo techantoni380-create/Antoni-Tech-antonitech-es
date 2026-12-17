@@ -269,4 +269,4 @@ Pendiente: los textos legales (aviso legal y privacidad) aún describen la activ
 
 ### Portada animada
 
-La cabecera de la portada usa `assets/lago-suiza.svg`: una ilustración original en SVG, animada solo con CSS (sin JavaScript). Yonathan camina con su portátil por la orilla de un lago suizo, se sienta en un banco y programa frente a los Alpes; el ciclo dura 24 segundos. Con "reducir movimiento" activado se muestra la escena final quieta. Los estilos de la cabecera están en `assets/portfolio.css`.
+La cabecera de la portada usa `assets/lago-suiza.svg`: una ilustración original en SVG, animada solo con CSS (sin JavaScript). Yonathan camina con su portátil por la orilla de un lago suizo, se sienta en un banco y programa frente a los Alpes; el ciclo dura 24 segundos. Alrededor hay vida suiza: tren rojo, telecabina, barco de vapor, velero, parapente, un chalet con café y terraza, una vecina regando flores, gente paseando, un perro y un ciclista. Con "reducir movimiento" activado se muestra la escena final quieta. Los estilos de la cabecera están en `assets/portfolio.css`.
