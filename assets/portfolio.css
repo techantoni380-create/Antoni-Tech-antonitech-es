@@ -17,23 +17,31 @@
 
 .header-contact svg{width:18px;height:18px}
 
-/* Home hero: full-width animated Swiss lake panorama, name and title over the sky. */
-.portfolio-hero{position:relative;padding-top:var(--header-full-height,218px);background:#6db6e8;overflow:hidden}
-.portfolio-hero-scene{position:relative}
-.portfolio-hero-scene::after{content:"";position:absolute;inset:0 0 auto;height:42%;background:linear-gradient(180deg,rgba(150,205,240,.95) 0%,rgba(150,205,240,.75) 45%,rgba(150,205,240,0) 100%);pointer-events:none}
-.portfolio-hero-scene img{display:block;width:100%;height:calc(100svh - var(--header-full-height,218px));min-height:520px;max-height:calc(100vw * 1160 / 1600);object-fit:cover;object-position:center bottom}
-.portfolio-hero-copy{position:absolute;left:0;right:0;top:calc(var(--header-full-height,218px) + clamp(24px,4vw,64px));text-align:center;color:#0c1f36}
-.portfolio-hero-copy .eyebrow{margin:0;color:#0d3d66;letter-spacing:.18em}
-.portfolio-hero h1{margin:10px 0 8px;font-size:clamp(44px,6.2vw,96px);line-height:1;color:#0c1f36}
-.portfolio-hero .hero-description{margin:0 auto;font-size:clamp(17px,1.6vw,22px);color:#123a5e}
-.portfolio-hero .hero-actions{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:28px;margin-top:22px}
+/* Home hero: plain and typographic. */
+.portfolio-hero{padding-top:var(--header-full-height,218px);background:var(--bg,#fafcfe);border-bottom:1px solid var(--line,#dce5ee)}
+.portfolio-hero-copy{padding-top:clamp(56px,9vw,120px);padding-bottom:clamp(56px,8vw,110px);color:#0c1f36}
+.portfolio-hero-copy .eyebrow{margin:0;color:#1d5f93;letter-spacing:.16em}
+.portfolio-hero h1{margin:14px 0 10px;font-size:clamp(48px,7vw,112px);line-height:.95;color:#0c1f36}
+.portfolio-hero .hero-role{margin:0;font-size:clamp(18px,1.8vw,24px);color:#007fbe}
+.portfolio-hero .hero-description{margin:18px 0 0;max-width:56ch;font-size:clamp(16px,1.3vw,18px);line-height:1.65;color:#3b5672}
+.portfolio-hero .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:28px;margin-top:32px}
 .portfolio-hero .text-link{color:#0c1f36}
+
+/* "¿Hablamos?" on the home page: animated Swiss lake panorama, copy over the sky. */
+.portfolio-contact-scene{position:relative;margin:72px 0 0;background:#6db6e8;overflow:hidden}
+.contact-scene-art{position:relative}
+.contact-scene-art::after{content:"";position:absolute;inset:0 0 auto;height:48%;background:linear-gradient(180deg,rgba(150,205,240,.95) 0%,rgba(150,205,240,.8) 50%,rgba(150,205,240,0) 100%);pointer-events:none}
+.contact-scene-art img{display:block;width:100%;height:auto;max-height:max(640px,100svh);object-fit:cover;object-position:center bottom}
+.contact-scene-copy{position:absolute;left:0;right:0;top:clamp(32px,5vw,80px);text-align:center;color:#0c1f36}
+.contact-scene-copy .eyebrow{margin:0;color:#0d3d66;letter-spacing:.16em}
+.contact-scene-copy h2{margin:8px 0 10px;font-size:clamp(40px,5vw,72px);line-height:1;color:#0c1f36}
+.contact-scene-copy p:last-child{margin:0 auto;max-width:56ch;color:#123a5e;line-height:1.6}
+.contact-scene-copy .portfolio-contact-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 26px;margin-top:20px}
+.contact-scene-copy .text-link{color:#0c1f36}
 @media (max-width:820px){
-  .portfolio-hero{background:#9fd0f0}
-  .portfolio-hero-copy{position:static;padding:36px 0 24px}
-  .portfolio-hero-scene{order:2}
-  .portfolio-hero{display:flex;flex-direction:column}
-  .portfolio-hero-copy{order:1}
-  .portfolio-hero-scene img{height:auto;min-height:0;aspect-ratio:4/3;max-height:none;object-position:72% bottom}
-  .portfolio-hero-scene::after{display:none}
+  .portfolio-contact-scene{display:flex;flex-direction:column;background:#9fd0f0}
+  .contact-scene-copy{position:static;order:1;padding:40px 0 24px}
+  .contact-scene-art{order:2}
+  .contact-scene-art::after{display:none}
+  .contact-scene-art img{aspect-ratio:4/3;max-height:none;object-position:72% bottom}
 }
