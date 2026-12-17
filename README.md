@@ -266,3 +266,7 @@ La web pasa de presentar servicios freelance a ser un portafolio personal:
 - Estilos nuevos en `assets/portfolio.css`. Los archivos de opiniones y del asistente se conservan, sin cargarse.
 
 Pendiente: los textos legales (aviso legal y privacidad) aún describen la actividad freelance, el asistente y las opiniones. Revísalos cuando completes la identificación legal.
+
+### Portada animada
+
+La cabecera de la portada usa `assets/lago-suiza.svg`: una ilustración original en SVG, animada solo con CSS (sin JavaScript). Yonathan camina con su portátil por la orilla de un lago suizo, se sienta en un banco y programa frente a los Alpes; el ciclo dura 24 segundos. Con "reducir movimiento" activado se muestra la escena final quieta. Los estilos de la cabecera están en `assets/portfolio.css`.
