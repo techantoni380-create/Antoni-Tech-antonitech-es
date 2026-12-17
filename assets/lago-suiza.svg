@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -260 1600 1160" preserveAspectRatio="xMidYMax slice" role="img" aria-labelledby="t">
 <title id="t">Ilustración animada: Yonathan camina con su portátil por la orilla de un lago suizo y se sienta en un banco frente a los Alpes</title>
 <defs>
   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#7fc0ec"/><stop offset=".55" stop-color="#bfe2f7"/><stop offset="1" stop-color="#eef7fc"/>
+    <stop offset="0" stop-color="#6db6e8"/><stop offset=".55" stop-color="#bfe2f7"/><stop offset="1" stop-color="#eef7fc"/>
   </linearGradient>
   <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#7cc0e6"/><stop offset=".35" stop-color="#3f97cf"/><stop offset="1" stop-color="#1f6fa8"/>
@@ -47,10 +47,11 @@
   /* 24 s story: walk in (0–38 %), sit and work (40–92 %), fade out and loop */
   .walker{animation:walk 24s linear infinite}
   @keyframes walk{
-    0%{transform:translate(-160px,800px) scale(1.2);opacity:0}
-    3%{opacity:1}
-    38%{transform:translate(1170px,800px) scale(1.2);opacity:1}
-    40%,100%{transform:translate(1170px,800px) scale(1.2);opacity:0}
+    0%{transform:translate(-160px,800px) scale(1.05);opacity:1}
+    36%{transform:translate(1180px,800px) scale(1.05);opacity:1}
+    36.4%,84%{transform:translate(1180px,800px) scale(1.05);opacity:0}
+    84.4%{transform:translate(1180px,800px) scale(1.05);opacity:1}
+    100%{transform:translate(1780px,800px) scale(1.05);opacity:1}
   }
   .stride{animation:stride .9s ease-in-out infinite alternate;transform-box:view-box}
   .leg-a{animation:legA .45s ease-in-out infinite alternate}
@@ -61,13 +62,13 @@
   .body-bob{animation:bodyBob .45s ease-in-out infinite alternate}
   @keyframes bodyBob{to{transform:translateY(-4px)}}
   .sitter{animation:sit 24s linear infinite;opacity:0}
-  @keyframes sit{0%,38%{opacity:0}41%,92%{opacity:1}97%,100%{opacity:0}}
+  @keyframes sit{0%,36%{opacity:0}36.4%,84%{opacity:1}84.4%,100%{opacity:0}}
   .screen{animation:screen 2.4s ease-in-out infinite alternate}
   @keyframes screen{from{opacity:.55}to{opacity:1}}
   .head-nod{animation:nod 5s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
   @keyframes nod{0%,70%,100%{transform:rotate(0)}80%{transform:rotate(-5deg)}90%{transform:rotate(3deg)}}
   .code{animation:code 24s steps(1) infinite;opacity:0}
-  @keyframes code{0%,43%{opacity:0}45%,90%{opacity:1}93%,100%{opacity:0}}
+  @keyframes code{0%{opacity:0}40%{opacity:1}81%{opacity:0}}
   .code .ln{animation:type 3s steps(6) infinite;transform-box:fill-box;transform-origin:left center}
   .code .ln:nth-child(2){animation-delay:.6s}.code .ln:nth-child(3){animation-delay:1.2s}.code .ln:nth-child(4){animation-delay:1.8s}
   @keyframes type{from{transform:scaleX(0)}60%,to{transform:scaleX(1)}}
@@ -83,7 +84,7 @@
   .gondola .cab{animation:swing 2.6s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 0}
   @keyframes swing{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
   .glider{animation:glide 60s linear infinite}
-  @keyframes glide{from{transform:translate(1700px,120px) scale(1.6)}to{transform:translate(500px,60px) scale(1.6)}}
+  @keyframes glide{from{transform:translate(1700px,120px) scale(1.6)}to{transform:translate(-300px,40px) scale(1.6)}}
   .glider-bob{animation:gbob 5s ease-in-out infinite alternate}
   @keyframes gbob{to{transform:translateY(26px) rotate(-4deg)}}
   .steamer{animation:steamer 70s linear infinite}
@@ -93,11 +94,11 @@
   @keyframes smoke{0%{opacity:.7;transform:translate(0,0) scale(.6)}100%{opacity:0;transform:translate(-26px,-40px) scale(1.6)}}
   .paddle{animation:spin 1.6s linear infinite;transform-box:fill-box;transform-origin:center}
   .ped1{animation:ped1 32s linear infinite}
-  @keyframes ped1{from{transform:translate(1720px,818px) scale(-1.05,1.05)}to{transform:translate(-140px,818px) scale(-1.05,1.05)}}
+  @keyframes ped1{from{transform:translate(1740px,818px) scale(-1.28,1.28)}to{transform:translate(-160px,818px) scale(-1.28,1.28)}}
   .ped2{animation:ped2 21s linear infinite;animation-delay:-8s}
-  @keyframes ped2{from{transform:translate(-140px,850px) scale(1.1)}to{transform:translate(1740px,850px) scale(1.1)}}
+  @keyframes ped2{from{transform:translate(-120px,852px) scale(1.28)}to{transform:translate(1740px,852px) scale(1.28)}}
   .bike{animation:bike 11s linear infinite;animation-delay:-3s}
-  @keyframes bike{0%{transform:translate(1760px,836px) scale(-1.2,1.2)}60%,100%{transform:translate(-200px,836px) scale(-1.2,1.2)}}
+  @keyframes bike{0%{transform:translate(1780px,836px) scale(-1.3,1.3)}60%,100%{transform:translate(-220px,836px) scale(-1.3,1.3)}}
   .dog-leg{animation:legA .3s ease-in-out infinite alternate}
   .dog-leg.b{animation-direction:alternate-reverse}
   .tail{animation:wag .35s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:0 100%}
@@ -118,12 +119,12 @@
     *{animation:none!important}
     .walker{opacity:0}
     .sitter,.code{opacity:1}
-    .train{transform:translateX(560px)}.ped1{transform:translate(420px,818px) scale(-1.05,1.05)}.ped2{transform:translate(900px,850px) scale(1.1)}.bike{display:none}.glider{transform:translate(1050px,80px) scale(1.6)}.steamer{transform:translateX(620px)}
+    .train{transform:translateX(560px)}.ped1{transform:translate(420px,818px) scale(-1.28,1.28)}.ped2{transform:translate(560px,852px) scale(1.28)}.bike{display:none}.glider{transform:translate(1050px,80px) scale(1.6)}.steamer{transform:translateX(620px)}
   }
 </style>
 
 <!-- sky -->
-<rect width="1600" height="900" fill="url(#sky)"/>
+<rect y="-260" width="1600" height="1160" fill="url(#sky)"/>
 <circle cx="1290" cy="150" r="130" fill="url(#sunG)"/>
 <circle cx="1290" cy="150" r="46" fill="#fff8d8"/>
 
@@ -170,7 +171,7 @@
   <line x1="940" y1="590" x2="1010" y2="590"/><line x1="1200" y1="470" x2="1230" y2="470"/><line x1="640" y1="586" x2="700" y2="586"/>
 </g>
 
-<g>
+<g transform="translate(-470 0)">
   <path d="M690 430 L904 254" stroke="#3b4656" stroke-width="2"/>
   <rect x="682" y="418" width="16" height="16" fill="#6b7686"/><rect x="896" y="244" width="16" height="14" fill="#6b7686"/>
   <g class="gondola"><g class="cab">
@@ -194,16 +195,7 @@
 </g>
 <path d="M1060 470 H1600" stroke="#ffffff" stroke-opacity=".35" stroke-width="2"/>
 
-<!-- sailboat -->
-<g class="boat" style="transform-origin:0 0"><g transform="translate(0 -40)"><g class="bob">
-  <path d="M300 592 L370 592 L358 606 L312 606Z" fill="#f6f2ea"/>
-  <path d="M334 590 L334 520" stroke="#5a4a3a" stroke-width="3"/>
-  <path d="M337 524 L372 586 L337 586Z" fill="#fff"/><path d="M331 532 L302 586 L331 586Z" fill="#f4d8d8"/>
-  <rect x="334" y="518" width="14" height="10" fill="#d52b1e"/>
-  <path d="M296 610 H376" stroke="#fff" stroke-opacity=".4" stroke-width="2"/>
-</g></g></g>
-
-<g class="steamer"><g class="bob">
+<g class="steamer"><g transform="translate(0 522) scale(.7) translate(0 -572)"><g class="bob">
   <path d="M0 548 L170 548 L160 570 L14 570Z" fill="#fbfaf6"/>
   <rect x="0" y="557" width="170" height="4" fill="#1d4f8c"/>
   <rect x="28" y="530" width="104" height="18" rx="3" fill="#ffffff"/>
@@ -214,7 +206,16 @@
   <path d="M166 530 V548" stroke="#5a4a3a" stroke-width="2"/><rect x="166" y="530" width="12" height="9" fill="#d52b1e"/><path d="M171 532 V537 M168.5 534.5 H173.5" stroke="#fff" stroke-width="1.6"/>
   <g transform="translate(76 562)"><g class="paddle"><circle r="10" fill="#c9433a"/><path d="M-10 0 H10 M0 -10 V10" stroke="#7a1e18" stroke-width="2"/></g></g>
   <path d="M-10 574 H180" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
-</g></g>
+</g></g></g>
+<!-- sailboat -->
+<g class="boat" style="transform-origin:0 0"><g transform="translate(0 -40)"><g class="bob">
+  <path d="M300 592 L370 592 L358 606 L312 606Z" fill="#f6f2ea"/>
+  <path d="M334 590 L334 520" stroke="#5a4a3a" stroke-width="3"/>
+  <path d="M337 524 L372 586 L337 586Z" fill="#fff"/><path d="M331 532 L302 586 L331 586Z" fill="#f4d8d8"/>
+  <rect x="334" y="518" width="14" height="10" fill="#d52b1e"/>
+  <path d="M296 610 H376" stroke="#fff" stroke-opacity=".4" stroke-width="2"/>
+</g></g></g>
+
 <g>
   <path d="M0 604 Q800 598 1600 604 L1600 616 Q800 610 0 616Z" fill="#c9c2b4"/>
   <rect y="612" width="1600" height="40" fill="#9a958c"/>
@@ -238,38 +239,8 @@
 </g>
 <!-- promenade -->
 <path d="M0 652 Q400 648 800 652 Q1200 656 1600 650 L1600 900 L0 900Z" fill="url(#grass)"/>
-<g transform="translate(560 0)">
-  <rect x="0" y="618" width="250" height="120" fill="#8b5a3c"/>
-  <g stroke="#7a4e33" stroke-width="2"><path d="M0 630 H250"/><path d="M0 642 H250"/><path d="M0 654 H250"/><path d="M0 666 H250"/><path d="M0 678 H250"/><path d="M0 690 H250"/><path d="M0 702 H250"/><path d="M0 714 H250"/><path d="M0 726 H250"/></g>
-  <rect x="0" y="690" width="250" height="48" fill="#f1ebe0"/>
-  <path d="M-30 624 L125 548 L280 624 L266 630 L125 562 L-16 630Z" fill="#6b3e26"/>
-  <path d="M-16 630 L125 562 L266 630Z" fill="#8b5a3c"/>
-  <circle cx="125" cy="600" r="11" fill="#f1ebe0"/><circle cx="125" cy="600" r="7" fill="#d52b1e"/>
-  <!-- upper windows with shutters and flower boxes -->
-  <g>
-    <rect x="30" y="636" width="34" height="34" fill="#fff3c8" class="lamp"/><path d="M47 636 V670 M30 653 H64" stroke="#7a4e33" stroke-width="2"/>
-    <rect x="18" y="636" width="10" height="34" fill="#c0392b"/><rect x="66" y="636" width="10" height="34" fill="#c0392b"/>
-    <rect x="22" y="670" width="50" height="8" fill="#6b3e26"/><g fill="#e2412f"><circle cx="28" cy="668" r="4"/><circle cx="40" cy="667" r="4"/><circle cx="52" cy="668" r="4"/><circle cx="64" cy="667" r="4"/></g>
-    <rect x="186" y="636" width="34" height="34" fill="#fff3c8"/><path d="M203 636 V670 M186 653 H220" stroke="#7a4e33" stroke-width="2"/>
-    <rect x="174" y="636" width="10" height="34" fill="#c0392b"/><rect x="222" y="636" width="10" height="34" fill="#c0392b"/>
-    <rect x="178" y="670" width="50" height="8" fill="#6b3e26"/><g fill="#f06aa0"><circle cx="184" cy="668" r="4"/><circle cx="196" cy="667" r="4"/><circle cx="208" cy="668" r="4"/><circle cx="220" cy="667" r="4"/></g>
-    <!-- person watering flowers on the balcony -->
-    <rect x="104" y="634" width="42" height="40" fill="#3b2a20"/>
-    <circle cx="125" cy="646" r="8" fill="#f0c19c"/><path d="M117 644 Q117 634 125 634 Q133 634 133 644Z" fill="#c9a227"/>
-    <rect x="117" y="654" width="16" height="20" rx="4" fill="#5aa0d6"/>
-    <g class="waterer"><rect x="131" y="656" width="18" height="10" rx="2" fill="#3f8f5a"/><path d="M149 659 L160 654" stroke="#3f8f5a" stroke-width="3"/></g>
-    <circle class="drop" cx="160" cy="662" r="1.8" fill="#7cc0e6"/><circle class="drop" cx="158" cy="662" r="1.8" fill="#7cc0e6" style="animation-delay:.5s"/>
-    <rect x="96" y="672" width="58" height="6" fill="#6b3e26"/><g stroke="#6b3e26" stroke-width="3"><path d="M98 678 V692"/><path d="M106 678 V692"/><path d="M114 678 V692"/><path d="M122 678 V692"/><path d="M130 678 V692"/><path d="M138 678 V692"/><path d="M146 678 V692"/><path d="M154 678 V692"/></g>
-  </g>
-  <!-- ground floor café -->
-  <rect x="24" y="700" width="70" height="38" fill="#ffe7a8"/><rect x="156" y="700" width="70" height="38" fill="#ffe7a8"/>
-  <rect x="108" y="700" width="34" height="38" fill="#6b3e26"/><circle cx="136" cy="720" r="2" fill="#f2c230"/>
-  <path d="M20 692 H230 L222 702 H28Z" fill="#d52b1e"/><path d="M28 702 L38 692 M48 702 L58 692 M68 702 L78 692 M88 702 L98 692 M108 702 L118 692 M128 702 L138 692 M148 702 L158 692 M168 702 L178 692 M188 702 L198 692 M208 702 L218 692" stroke="#fff" stroke-width="5"/>
-  <rect x="80" y="676" width="90" height="14" rx="3" fill="#1d2a44"/><text x="125" y="687" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" fill="#fff">CAFÉ · KAFI</text>
-  <g fill="#4a2f22"><circle cx="40" cy="728" r="3"/><circle cx="60" cy="724" r="3"/><circle cx="176" cy="726" r="3"/><circle cx="200" cy="722" r="3"/></g>
-</g>
 <!-- terrace -->
-<g transform="translate(850 0)">
+<g transform="translate(790 742) scale(2.2) translate(0 -740)">
   <path d="M-38 676 Q0 650 38 676Z" fill="#f6f2ea"/><path d="M-38 676 Q-19 666 0 676 Q19 666 38 676" fill="#d52b1e"/>
   <rect x="-1.5" y="660" width="3" height="80" fill="#6b5a48"/>
   <ellipse cx="0" cy="716" rx="24" ry="5" fill="#f1ebe0"/><rect x="-2" y="716" width="4" height="24" fill="#6b5a48"/>
@@ -289,29 +260,6 @@
 <g fill="#ffffff"><circle cx="300" cy="872" r="4"/><circle cx="560" cy="882" r="3"/><circle cx="980" cy="876" r="4"/><circle cx="1330" cy="884" r="3"/></g>
 <g fill="#f6c64a"><circle cx="312" cy="880" r="3"/><circle cx="1000" cy="868" r="3"/><circle cx="700" cy="874" r="3"/></g>
 
-<g class="ped2"><g class="body-bob" style="animation-duration:.5s">
-    <g class="leg-b" style="transform-origin:0 -50px;animation-duration:.5s"><rect x="-5" y="-52" width="10" height="48" rx="5" fill="#3d4f3a"/><ellipse cx="4" cy="-4" rx="9" ry="4.5" fill="#3a3a3a"/></g>
-    <g class="arm-a" style="transform-origin:-2px -92px;animation-duration:.5s"><rect x="-6" y="-95" width="9" height="42" rx="4.5" fill="#f2b84b"/><circle cx="-1.5" cy="-53" r="4.5" fill="#c98d64"/></g>
-    <g class="leg-a" style="transform-origin:0 -50px;animation-duration:.5s"><rect x="-5" y="-52" width="10" height="48" rx="5" fill="#3d4f3a"/><ellipse cx="4" cy="-4" rx="9" ry="4.5" fill="#2b2b2b"/></g>
-    <path d="M-15 -48 L-14 -90 Q-11 -100 0 -100 Q12 -100 15 -90 L15 -48Z" fill="#f2b84b"/>
-    <rect x="-22" y="-92" width="14" height="30" rx="4" fill="#3f6fb5"/>
-    <circle cx="3" cy="-114" r="14" fill="#c98d64"/>
-    <path d="M-12 -112 Q-14 -132 4 -132 Q18 -132 18 -120 Q10 -122 4 -118 Q-2 -122 -5 -112Z" fill="#2d2a26"/>
-  </g></g>
-<g class="bike">
-  <g fill="none" stroke="#2a2f3a" stroke-width="3">
-    <g class="wheel"><circle cx="-30" cy="-16" r="16"/><path d="M-30 -32 V0 M-46 -16 H-14"/></g>
-    <g class="wheel"><circle cx="34" cy="-16" r="16"/><path d="M34 -32 V0 M18 -16 H50"/></g>
-    <path d="M-30 -16 L-4 -16 L14 -44 L-14 -44 Z M-4 -16 L-16 -50 M14 -44 L34 -16 M14 -44 L10 -56 H20"/>
-  </g>
-  <rect x="-24" y="-54" width="20" height="5" rx="2" fill="#222"/>
-  <g class="pedal"><path d="M-10 -16 L2 -16" stroke="#555" stroke-width="3"/></g>
-  <path d="M-14 -52 L-6 -90 Q0 -98 10 -92 L16 -66" fill="#2f9e6e"/>
-  <path d="M-12 -52 L0 -32 L-4 -16" stroke="#1d2a44" stroke-width="9" stroke-linecap="round" fill="none"/>
-  <path d="M6 -86 L18 -58" stroke="#2f9e6e" stroke-width="8" stroke-linecap="round"/>
-  <circle cx="6" cy="-106" r="12" fill="#f0c19c"/>
-  <path d="M-8 -108 Q-6 -124 8 -122 Q20 -120 20 -108 Z" fill="#e2412f"/>
-</g>
 <!-- Swiss flag -->
 <g transform="translate(1390 640)">
   <rect x="-3" y="0" width="5" height="128" fill="#6b5a48"/>
@@ -329,32 +277,35 @@
   <g class="leaves" style="animation-delay:-2s"><circle cx="0" cy="-70" r="70" fill="#d98a3a"/><circle cx="-40" cy="-40" r="46" fill="#e9a04a"/><circle cx="40" cy="-34" r="48" fill="#c9762f"/></g>
 </g>
 
-<!-- bench (seen from behind), sitter, backrest drawn over the sitter -->
-<g transform="translate(1180 740) scale(1.2)">
-  <rect x="-86" y="2" width="172" height="10" rx="3" fill="#7a4e33"/>
-  <rect x="-78" y="10" width="8" height="36" fill="#3b3f46"/><rect x="70" y="10" width="8" height="36" fill="#3b3f46"/>
-
+<!-- bench seen from the front; the person sits facing us -->
+<g transform="translate(1180 747) scale(1.05)">
+  <rect x="-90" y="-52" width="180" height="11" rx="3" fill="#8b5a3c"/>
+  <rect x="-90" y="-34" width="180" height="11" rx="3" fill="#7f5236"/>
+  <rect x="-80" y="-56" width="7" height="104" fill="#3b3f46"/><rect x="73" y="-56" width="7" height="104" fill="#3b3f46"/>
+  <rect x="-92" y="-4" width="184" height="12" rx="3" fill="#9a6644"/>
   <g class="sitter">
-    <ellipse cx="0" cy="-30" rx="70" ry="42" fill="url(#glow)" class="screen"/>
-    <rect x="-38" y="-14" width="76" height="6" rx="2" fill="#c7d0dc"/>
-    <path d="M-30 0 L-34 -54 Q-30 -66 -16 -68 L16 -68 Q30 -66 34 -54 L30 0Z" fill="#24406f"/>
-    <path d="M-18 -68 Q0 -54 18 -68 Q12 -80 0 -80 Q-12 -80 -18 -68Z" fill="#1c335c"/>
+    <rect x="-18" y="6" width="13" height="38" rx="6" fill="#1d2a44"/><rect x="5" y="6" width="13" height="38" rx="6" fill="#16213a"/>
+    <ellipse cx="-14" cy="45" rx="11" ry="5" fill="#fff"/><ellipse cx="14" cy="45" rx="11" ry="5" fill="#f4f4f4"/>
+    <rect x="-22" y="-6" width="44" height="16" rx="7" fill="#1d2a44"/>
+    <path d="M-26 0 L-28 -56 Q-24 -66 -10 -68 L10 -68 Q24 -66 28 -56 L26 0Z" fill="#24406f"/>
+    <path d="M-12 -68 Q0 -58 12 -68" stroke="#1c335c" stroke-width="5" fill="none"/>
     <g class="head-nod">
-      <circle cx="0" cy="-90" r="17" fill="#f0c19c"/>
-      <path d="M-18 -90 Q-20 -112 0 -112 Q20 -112 18 -90 Q16 -80 0 -78 Q-16 -80 -18 -90Z" fill="#1b1d2e"/>
-      <path d="M-19 -92 Q-22 -88 -17 -84" stroke="#f0c19c" stroke-width="4" fill="none"/>
-      <path d="M-16 -94 L-22 -92 M16 -94 L22 -92" stroke="#2fc6e0" stroke-width="2"/>
+      <circle cx="0" cy="-86" r="17" fill="#f0c19c"/>
+      <path d="M-18 -88 Q-20 -110 0 -110 Q20 -110 18 -88 Q12 -100 0 -98 Q-10 -100 -18 -88Z" fill="#1b1d2e"/>
+      <circle cx="-7" cy="-86" r="5.5" fill="none" stroke="#2fc6e0" stroke-width="2"/><circle cx="7" cy="-86" r="5.5" fill="none" stroke="#2fc6e0" stroke-width="2"/>
+      <path d="M-1.5 -86 H1.5" stroke="#2fc6e0" stroke-width="2"/>
+      <path d="M-4 -76 Q0 -73 4 -76" stroke="#b5765a" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <ellipse cx="0" cy="-82" rx="16" ry="12" fill="#7ff3ff" opacity=".12" class="screen"/>
     </g>
-    <path d="M-30 -48 Q-44 -30 -26 -14" stroke="#24406f" stroke-width="12" stroke-linecap="round" fill="none"/>
-    <path d="M30 -48 Q44 -30 26 -14" stroke="#24406f" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M-26 -54 Q-36 -30 -22 -18" stroke="#24406f" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <path d="M26 -54 Q36 -30 22 -18" stroke="#24406f" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <path d="M-30 -42 L30 -42 L34 -6 L-34 -6Z" fill="#dfe6ef" stroke="#8f9bb0" stroke-width="2"/>
+    <circle cx="0" cy="-24" r="5" fill="#2fc6e0"/>
+    <rect x="-36" y="-8" width="72" height="5" rx="2" fill="#b9c3d1"/>
   </g>
 
-  <rect x="-90" y="-40" width="180" height="11" rx="3" fill="#8b5a3c"/>
-  <rect x="-90" y="-22" width="180" height="11" rx="3" fill="#7f5236"/>
-  <rect x="-82" y="-44" width="7" height="58" fill="#3b3f46"/><rect x="75" y="-44" width="7" height="58" fill="#3b3f46"/>
-
-  <g class="code" transform="translate(40 -168)">
-    <rect width="150" height="74" rx="10" fill="#0f1b33" opacity=".88"/>
+  <g class="code" transform="translate(34 -196)">
+    <rect width="150" height="74" rx="10" fill="#0f1b33" opacity=".9"/>
     <circle cx="14" cy="12" r="3" fill="#ff5f57"/><circle cx="24" cy="12" r="3" fill="#febc2e"/><circle cx="34" cy="12" r="3" fill="#28c840"/>
     <g>
       <rect class="ln" x="14" y="24" width="84" height="6" rx="3" fill="#7ff3ff"/>
@@ -362,7 +313,7 @@
       <rect class="ln" x="26" y="48" width="70" height="6" rx="3" fill="#c6d3e6"/>
       <rect class="ln" x="14" y="60" width="44" height="6" rx="3" fill="#7ff3ff"/>
     </g>
-    <path d="M30 74 L22 90 L46 74Z" fill="#0f1b33" opacity=".88"/>
+    <path d="M18 74 L8 92 L36 74Z" fill="#0f1b33" opacity=".9"/>
   </g>
 </g>
 
@@ -400,4 +351,27 @@
     <rect x="-22" y="-32" width="5" height="12" rx="2" fill="#c4813f" class="tail"/>
   </g>
   <path d="M6 -58 Q40 -50 62 -38" stroke="#333" stroke-width="1.5" fill="none"/></g>
+<g class="bike">
+  <g fill="none" stroke="#2a2f3a" stroke-width="3">
+    <g class="wheel"><circle cx="-30" cy="-16" r="16"/><path d="M-30 -32 V0 M-46 -16 H-14"/></g>
+    <g class="wheel"><circle cx="34" cy="-16" r="16"/><path d="M34 -32 V0 M18 -16 H50"/></g>
+    <path d="M-30 -16 L-4 -16 L14 -44 L-14 -44 Z M-4 -16 L-16 -50 M14 -44 L34 -16 M14 -44 L10 -56 H20"/>
+  </g>
+  <rect x="-24" y="-54" width="20" height="5" rx="2" fill="#222"/>
+  <g class="pedal"><path d="M-10 -16 L2 -16" stroke="#555" stroke-width="3"/></g>
+  <path d="M-14 -52 L-6 -90 Q0 -98 10 -92 L16 -66" fill="#2f9e6e"/>
+  <path d="M-12 -52 L0 -32 L-4 -16" stroke="#1d2a44" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <path d="M6 -86 L18 -58" stroke="#2f9e6e" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="6" cy="-106" r="12" fill="#f0c19c"/>
+  <path d="M-8 -108 Q-6 -124 8 -122 Q20 -120 20 -108 Z" fill="#e2412f"/>
+</g>
+<g class="ped2"><g class="body-bob" style="animation-duration:.5s">
+    <g class="leg-b" style="transform-origin:0 -50px;animation-duration:.5s"><rect x="-5" y="-52" width="10" height="48" rx="5" fill="#3d4f3a"/><ellipse cx="4" cy="-4" rx="9" ry="4.5" fill="#3a3a3a"/></g>
+    <g class="arm-a" style="transform-origin:-2px -92px;animation-duration:.5s"><rect x="-6" y="-95" width="9" height="42" rx="4.5" fill="#f2b84b"/><circle cx="-1.5" cy="-53" r="4.5" fill="#c98d64"/></g>
+    <g class="leg-a" style="transform-origin:0 -50px;animation-duration:.5s"><rect x="-5" y="-52" width="10" height="48" rx="5" fill="#3d4f3a"/><ellipse cx="4" cy="-4" rx="9" ry="4.5" fill="#2b2b2b"/></g>
+    <path d="M-15 -48 L-14 -90 Q-11 -100 0 -100 Q12 -100 15 -90 L15 -48Z" fill="#f2b84b"/>
+    <rect x="-22" y="-92" width="14" height="30" rx="4" fill="#3f6fb5"/>
+    <circle cx="3" cy="-114" r="14" fill="#c98d64"/>
+    <path d="M-12 -112 Q-14 -132 4 -132 Q18 -132 18 -120 Q10 -122 4 -118 Q-2 -122 -5 -112Z" fill="#2d2a26"/>
+  </g></g>
 </svg>
