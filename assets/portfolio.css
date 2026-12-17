@@ -1,0 +1,47 @@
+/* Portfolio layer: project facts on the home cards and the professional contact block. */
+.project-facts{display:grid;gap:10px;margin:4px 20px 14px;padding:14px 0 0;border-top:1px solid var(--line,#dce5ee)}
+.project-facts div{display:grid;grid-template-columns:92px 1fr;gap:10px;align-items:baseline}
+.project-facts dt{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted,#53677c);font-weight:600}
+.project-facts dd{margin:0;font-size:13.5px;line-height:1.6;color:var(--text,#142a40)}
+.project-more{margin:0 20px 18px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--cyan,#007fbe)}
+.project-card-link:hover .project-more,.project-card-link:focus-visible .project-more{text-decoration:underline;text-underline-offset:4px}
+@media (max-width:560px){.project-facts{margin-inline:15px}.project-more{margin-inline:15px}.project-facts div{grid-template-columns:1fr;gap:2px}}
+
+.portfolio-contact{margin-top:72px;margin-bottom:88px}
+.portfolio-contact-card{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:center;padding:48px;border:1px solid var(--line,#dce5ee);border-radius:20px;background:var(--panel,#fff)}
+.portfolio-contact h2{margin:8px 0 14px;font-family:inherit;font-weight:400;letter-spacing:-.02em;font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:none}
+.portfolio-contact-copy p:last-child{margin:0;max-width:56ch;color:var(--muted,#53677c);line-height:1.7}
+.portfolio-contact-links{list-style:none;margin:0;padding:0;display:grid;gap:16px;justify-items:start}
+.portfolio-contact-links .button{max-width:100%;overflow-wrap:anywhere;text-transform:none;letter-spacing:.01em}
+@media (max-width:820px){.portfolio-contact{margin-top:48px;margin-bottom:56px}.portfolio-contact-card{grid-template-columns:1fr;padding:32px 24px;gap:24px}}
+
+.header-contact svg{width:18px;height:18px}
+
+/* Home hero: plain and typographic. */
+.portfolio-hero{padding-top:var(--header-full-height,218px);background:var(--bg,#fafcfe);border-bottom:1px solid var(--line,#dce5ee)}
+.portfolio-hero-copy{padding-top:clamp(56px,9vw,120px);padding-bottom:clamp(56px,8vw,110px);color:#0c1f36}
+.portfolio-hero-copy .eyebrow{margin:0;color:#1d5f93;letter-spacing:.16em}
+.portfolio-hero h1{margin:14px 0 10px;font-size:clamp(48px,7vw,112px);line-height:.95;color:#0c1f36}
+.portfolio-hero .hero-role{margin:0;font-size:clamp(18px,1.8vw,24px);color:#007fbe}
+.portfolio-hero .hero-description{margin:18px 0 0;max-width:56ch;font-size:clamp(16px,1.3vw,18px);line-height:1.65;color:#3b5672}
+.portfolio-hero .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:28px;margin-top:32px}
+.portfolio-hero .text-link{color:#0c1f36}
+
+/* "¿Hablamos?" on the home page: animated Swiss lake panorama, copy over the sky. */
+.portfolio-contact-scene{position:relative;margin:72px 0 0;background:#6db6e8;overflow:hidden}
+.contact-scene-art{position:relative}
+.contact-scene-art::after{content:"";position:absolute;inset:0 0 auto;height:48%;background:linear-gradient(180deg,rgba(150,205,240,.95) 0%,rgba(150,205,240,.8) 50%,rgba(150,205,240,0) 100%);pointer-events:none}
+.contact-scene-art img{display:block;width:100%;height:auto;max-height:max(640px,100svh);object-fit:cover;object-position:center bottom}
+.contact-scene-copy{position:absolute;left:0;right:0;top:clamp(32px,5vw,80px);text-align:center;color:#0c1f36}
+.contact-scene-copy .eyebrow{margin:0;color:#0d3d66;letter-spacing:.16em}
+.contact-scene-copy h2{margin:8px 0 10px;font-size:clamp(40px,5vw,72px);line-height:1;color:#0c1f36}
+.contact-scene-copy p:last-child{margin:0 auto;max-width:56ch;color:#123a5e;line-height:1.6}
+.contact-scene-copy .portfolio-contact-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 26px;margin-top:20px}
+.contact-scene-copy .text-link{color:#0c1f36}
+@media (max-width:820px){
+  .portfolio-contact-scene{display:flex;flex-direction:column;background:#9fd0f0}
+  .contact-scene-copy{position:static;order:1;padding:40px 0 24px}
+  .contact-scene-art{order:2}
+  .contact-scene-art::after{display:none}
+  .contact-scene-art img{aspect-ratio:4/3;max-height:none;object-position:72% bottom}
+}

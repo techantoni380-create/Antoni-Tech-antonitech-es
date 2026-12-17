@@ -254,3 +254,19 @@ Bloque después de Proyectos y antes de Servicios, con estrellas de 1 a 5 y tres
 Esta versión identifica a Yonathan Alvarado como el profesional freelance detrás de Antoni Tech: desarrollo web y de software, diseño gráfico y sistemas, desde Reus (Tarragona) para toda España y clientes internacionales. La biografía, proyectos y contacto reflejan su experiencia en proyectos para España, Suiza y Estados Unidos.
 
 Se han actualizado los títulos y descripciones de las cinco páginas principales, los datos para compartir en redes y la autoría. El sitemap y las URLs existentes se mantienen. Estos cambios no verifican Search Console ni garantizan posiciones en Google: la indexación y los resultados deben comprobarse allí tras publicar.
+
+## Versión portafolio (diciembre de 2026)
+
+La web pasa de presentar servicios freelance a ser un portafolio personal:
+
+- Portada centrada en los proyectos, con reto, papel y tecnologías en cada tarjeta, enlazando a su ficha.
+- Se retiran de la portada los servicios, sectores, proceso de trabajo, opiniones y llamadas a pedir presupuesto.
+- El contacto es por correo, LinkedIn y GitHub. WhatsApp y el teléfono ya no aparecen en las páginas.
+- `servicios/` redirige a `proyectos/` y sale del sitemap. Se retira el asistente "¿Tienes una idea?" de todas las páginas.
+- Estilos nuevos en `assets/portfolio.css`. Los archivos de opiniones y del asistente se conservan, sin cargarse.
+
+Pendiente: los textos legales (aviso legal y privacidad) aún describen la actividad freelance, el asistente y las opiniones. Revísalos cuando completes la identificación legal.
+
+### Escena animada en "¿Hablamos?"
+
+La portada empieza con una cabecera sobria (nombre, título y botones). El bloque "¿Hablamos?" del final de la portada es un paisaje panorámico a todo lo ancho, con el texto y los enlaces de contacto sobre el cielo. Usa `assets/lago-suiza.svg`: una ilustración original en SVG, animada solo con CSS (sin JavaScript). Yonathan camina con su portátil por la orilla de un lago suizo, se sienta en un banco a programar y luego sigue su paseo; el ciclo dura 24 segundos. Cada elemento entra y sale por los bordes y se dibuja por orden de profundidad, para que nadie pase por delante y por detrás de un objeto a la vez. Alrededor hay vida suiza: tren rojo, telecabina, barco de vapor, velero, parapente, una terraza con dos personas brindando, gente paseando, un perro y un ciclista. Con "reducir movimiento" activado se muestra la escena final quieta. Los estilos están en `assets/portfolio.css`.

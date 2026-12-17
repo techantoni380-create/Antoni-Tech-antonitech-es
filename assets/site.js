@@ -114,15 +114,15 @@
   const heroSound = hero?.querySelector('.hero-sound');
   const heroStart = hero?.querySelector('.hero-film-start');
   const slides = [
-    { eyebrow: ['ANTONI TECH · EN MOVIMIENTO', 'ANTONI TECH · IN MOTION'],
-      es: ['TU IDEA.', 'EN', 'ACCIÓN.'], en: ['YOUR IDEA.', 'IN', 'MOTION.'],
-      description: ['Webs, apps y software a medida para empresas de España y otros países.', 'Custom websites, apps and software for businesses in Spain and internationally.'] },
-    { eyebrow: ['DESARROLLO WEB · DISEÑO · TECNOLOGÍA', 'WEB DEVELOPMENT · DESIGN · TECHNOLOGY'],
+    { eyebrow: ['PORTAFOLIO · YONATHAN ALVARADO', 'PORTFOLIO · YONATHAN ALVARADO'],
       es: ['DISEÑO.', 'CÓDIGO.', 'IMPACTO.'], en: ['DESIGN.', 'CODE.', 'IMPACT.'],
-      description: ['Webs, apps móviles y software a medida para dar forma a tu próximo proyecto.', 'Websites, mobile apps and custom software to bring your next project to life.'] },
-    { eyebrow: ['SOLUCIONES DIGITALES · FREELANCE', 'DIGITAL SOLUTIONS · FREELANCE'],
+      description: ['Desarrollador full stack y diseñador gráfico. Una selección de proyectos publicados en España, Suiza y Estados Unidos.', 'Full stack developer and graphic designer. A selection of live projects for Spain, Switzerland and the United States.'] },
+    { eyebrow: ['PROYECTOS · DISEÑO Y DESARROLLO', 'WORK · DESIGN & DEVELOPMENT'],
+      es: ['IDEAS.', 'HECHAS', 'WEB.'], en: ['IDEAS.', 'BUILT FOR', 'THE WEB.'],
+      description: ['Tiendas online, plataformas y webs de autor, del diseño visual al código en producción.', 'Online shops, platforms and author websites, from visual design to production code.'] },
+    { eyebrow: ['WEB · SOFTWARE · DISEÑO GRÁFICO', 'WEB · SOFTWARE · GRAPHIC DESIGN'],
       es: ['WEB.', 'APPS.', 'SOFTWARE.'], en: ['WEB.', 'APPS.', 'SOFTWARE.'],
-      description: ['Diseño y desarrollo soluciones digitales a medida para tu negocio.', 'I design and develop digital solutions tailored to your business.'] }
+      description: ['Frontend, backend y sistemas, con una base de diseño gráfico y formación en Ingeniería Informática.', 'Frontend, backend and systems, grounded in graphic design and Computer Engineering studies.'] }
   ];
   let activeSlide = 0;
   let slideshowTimer = null;
@@ -476,9 +476,6 @@
 
   const form = document.getElementById('contact-form');
   if (form) {
-    const requestedService = new URLSearchParams(window.location.search).get('servicio');
-    const service = form.elements.namedItem('service');
-    if ([...service.options].some(option => option.value === requestedService)) service.value = requestedService;
     form.addEventListener('submit', event => {
       event.preventDefault();
       if (!form.reportValidity()) return;
@@ -486,23 +483,17 @@
       const email = form.elements.namedItem('email').value.trim();
       const message = form.elements.namedItem('message').value.trim();
       if (!name || message.length < 10) {
-        document.getElementById('form-status').textContent = language === 'es' ? 'Añade tu nombre y al menos diez caracteres sobre tu proyecto.' : 'Add your name and at least ten characters about your project.';
+        document.getElementById('form-status').textContent = language === 'es' ? 'Añade tu nombre y al menos diez caracteres en el mensaje.' : 'Add your name and at least ten characters to your message.';
         return;
       }
-      const serviceName = service.selectedOptions[0].textContent;
-      const subject = language === 'es' ? `Nuevo proyecto: ${serviceName}` : `New project: ${serviceName}`;
+      const subject = language === 'es' ? `Contacto desde antonitech.es: ${name}` : `Contact from antonitech.es: ${name}`;
       const body = language === 'es'
-        ? `Hola, Yonathan.\n\nSoy ${name}.\nCorreo: ${email}\nServicio: ${serviceName}\n\n${message}\n\nEnviado desde Antoni Tech.`
-        : `Hi Yonathan,\n\nI’m ${name}.\nEmail: ${email}\nService: ${serviceName}\n\n${message}\n\nSent from Antoni Tech.`;
-      const whatsapp = event.submitter?.value === 'whatsapp';
-      const destination = whatsapp
-        ? `https://wa.me/34635977484?text=${encodeURIComponent(body)}`
-        : `mailto:techantoni380@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        ? `Hola, Yonathan.\n\nSoy ${name}.\nCorreo: ${email}\n\n${message}`
+        : `Hi Yonathan,\n\nI’m ${name}.\nEmail: ${email}\n\n${message}`;
       document.getElementById('form-status').textContent = language === 'es'
-        ? `Tu mensaje está preparado. Revisa y confirma el envío en ${whatsapp ? 'WhatsApp' : 'tu aplicación de correo'}.`
-        : `Your message is ready. Review and confirm sending in ${whatsapp ? 'WhatsApp' : 'your email app'}.`;
-      if (whatsapp) window.open(destination, '_blank', 'noopener,noreferrer');
-      else window.location.href = destination;
+        ? 'Tu mensaje está preparado. Revisa y confirma el envío en tu aplicación de correo.'
+        : 'Your message is ready. Review and confirm sending in your email app.';
+      window.location.href = `mailto:techantoni380@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
   }
   setLanguage(language);
