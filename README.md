@@ -254,3 +254,15 @@ Bloque después de Proyectos y antes de Servicios, con estrellas de 1 a 5 y tres
 Esta versión identifica a Yonathan Alvarado como el profesional freelance detrás de Antoni Tech: desarrollo web y de software, diseño gráfico y sistemas, desde Reus (Tarragona) para toda España y clientes internacionales. La biografía, proyectos y contacto reflejan su experiencia en proyectos para España, Suiza y Estados Unidos.
 
 Se han actualizado los títulos y descripciones de las cinco páginas principales, los datos para compartir en redes y la autoría. El sitemap y las URLs existentes se mantienen. Estos cambios no verifican Search Console ni garantizan posiciones en Google: la indexación y los resultados deben comprobarse allí tras publicar.
+
+## Versión portafolio (diciembre de 2026)
+
+La web pasa de presentar servicios freelance a ser un portafolio personal:
+
+- Portada centrada en los proyectos, con reto, papel y tecnologías en cada tarjeta, enlazando a su ficha.
+- Se retiran de la portada los servicios, sectores, proceso de trabajo, opiniones y llamadas a pedir presupuesto.
+- El contacto es por correo, LinkedIn y GitHub. WhatsApp y el teléfono ya no aparecen en las páginas.
+- `servicios/` redirige a `proyectos/` y sale del sitemap. Se retira el asistente "¿Tienes una idea?" de todas las páginas.
+- Estilos nuevos en `assets/portfolio.css`. Los archivos de opiniones y del asistente se conservan, sin cargarse.
+
+Pendiente: los textos legales (aviso legal y privacidad) aún describen la actividad freelance, el asistente y las opiniones. Revísalos cuando completes la identificación legal.

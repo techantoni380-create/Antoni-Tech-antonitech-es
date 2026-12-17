@@ -1,0 +1,18 @@
+/* Portfolio layer: project facts on the home cards and the professional contact block. */
+.project-facts{display:grid;gap:10px;margin:4px 20px 14px;padding:14px 0 0;border-top:1px solid var(--line,#dce5ee)}
+.project-facts div{display:grid;grid-template-columns:92px 1fr;gap:10px;align-items:baseline}
+.project-facts dt{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted,#53677c);font-weight:600}
+.project-facts dd{margin:0;font-size:13.5px;line-height:1.6;color:var(--text,#142a40)}
+.project-more{margin:0 20px 18px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--cyan,#007fbe)}
+.project-card-link:hover .project-more,.project-card-link:focus-visible .project-more{text-decoration:underline;text-underline-offset:4px}
+@media (max-width:560px){.project-facts{margin-inline:15px}.project-more{margin-inline:15px}.project-facts div{grid-template-columns:1fr;gap:2px}}
+
+.portfolio-contact{margin-top:72px;margin-bottom:88px}
+.portfolio-contact-card{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:center;padding:48px;border:1px solid var(--line,#dce5ee);border-radius:20px;background:var(--panel,#fff)}
+.portfolio-contact h2{margin:8px 0 14px;font-family:inherit;font-weight:400;letter-spacing:-.02em;font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:none}
+.portfolio-contact-copy p:last-child{margin:0;max-width:56ch;color:var(--muted,#53677c);line-height:1.7}
+.portfolio-contact-links{list-style:none;margin:0;padding:0;display:grid;gap:16px;justify-items:start}
+.portfolio-contact-links .button{max-width:100%;overflow-wrap:anywhere;text-transform:none;letter-spacing:.01em}
+@media (max-width:820px){.portfolio-contact{margin-top:48px;margin-bottom:56px}.portfolio-contact-card{grid-template-columns:1fr;padding:32px 24px;gap:24px}}
+
+.header-contact svg{width:18px;height:18px}
