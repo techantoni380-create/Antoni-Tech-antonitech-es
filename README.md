@@ -272,7 +272,3 @@ Pendiente: los textos legales (aviso legal y privacidad) aún describen la activ
 La cabecera de la portada es un paisaje panorámico a todo lo ancho, con el nombre y el título sobre el cielo. Usa `assets/lago-suiza.svg`: una ilustración original en SVG, animada solo con CSS (sin JavaScript). Yonathan camina con su portátil por la orilla de un lago suizo, se sienta en un banco a programar y luego sigue su paseo; el ciclo dura 24 segundos. Cada elemento entra y sale por los bordes y se dibuja por orden de profundidad, para que nadie pase por delante y por detrás de un objeto a la vez. Alrededor hay vida suiza: tren rojo, telecabina, barco de vapor, velero, parapente, una terraza con dos personas brindando, gente paseando, un perro y un ciclista. Con "reducir movimiento" activado se muestra la escena final quieta. Los estilos de la cabecera están en `assets/portfolio.css`.
 
 - Ubicación: la web indica Suiza (contacto, pie y fichas). Studi1 sigue mencionando Reus porque es la ubicación del gimnasio. El aviso legal mantiene Reus hasta completar la identificación legal.
-
-### PH Autoservice
-
-Quinto proyecto del portafolio, presentado como propuesta de diseño porque el taller aún no la ha aprobado. Enlaza a la propuesta en GitHub Pages; la imagen es `assets/ph-autoservice.webp`. Si cambia de dirección o pasa a ser la web oficial, hay que actualizar la portada, `proyectos/` y su ficha.

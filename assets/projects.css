@@ -53,8 +53,6 @@
 .work-edis-alvarado .work-media-logo{left:52%;display:flex;align-items:center;justify-content:center;padding:54px;background:radial-gradient(ellipse at 60% 50%,#e8d8ac80,transparent 72%)}
 .work-edis-alvarado .work-media-logo img{object-fit:contain;max-height:390px;filter:drop-shadow(0 14px 22px #5e49151c)}
 .work-index .work-edis-alvarado:after{background:linear-gradient(90deg,var(--feature-bg) 28%,transparent 72%)}
-.work-index .work-ph-autoservice{--feature-bg:#08090b}
-.work-ph-autoservice .work-media img{object-position:78% 0}
 @media(min-width:1700px){.work-index .work-project{min-height:680px}}
 @media(max-width:1000px){
   .work-index .wrap{width:calc(100% - 56px)}
